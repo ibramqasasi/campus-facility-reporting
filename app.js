@@ -16,6 +16,7 @@ var facilityRouter = require('./routes/facility');
 var reportRouter = require('./routes/report');
 var reportHistoryRouter = require('./routes/report-status-history');
 var notificationRouter = require('./routes/notification');
+var authRouter = require('./routes/auth');
 
 var app = express();
 
@@ -50,6 +51,7 @@ app.use('/facility', facilityRouter)
 app.use('/report', reportRouter)
 app.use('/report-status-history', reportHistoryRouter)
 app.use('/notification', notificationRouter)
+app.use('/auth', authRouter)
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
