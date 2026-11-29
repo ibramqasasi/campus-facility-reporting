@@ -46,11 +46,11 @@ app.use(flash())
 
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
-app.use('/profile', profileRouter)
-app.use('/facility', facilityRouter)
-app.use('/report', reportRouter)
+app.use('/profiles', profileRouter)
+app.use('/facilities', facilityRouter)
+app.use('/reports', reportRouter)
 app.use('/report-status-history', reportHistoryRouter)
-app.use('/notification', notificationRouter)
+app.use('/notifications', notificationRouter)
 app.use('/auth', authRouter)
 
 // catch 404 and forward to error handler
