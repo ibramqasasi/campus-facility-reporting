@@ -11,6 +11,11 @@ var session = require('express-session');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
+var profileRouter = require('./routes/profile');
+var facilityRouter = require('./routes/facility');
+var reportRouter = require('./routes/report');
+var reportHistoryRouter = require('./routes/report-status-history');
+var notificationRouter = require('./routes/notification');
 
 var app = express();
 
@@ -40,6 +45,11 @@ app.use(flash())
 
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
+app.use('/profile', profileRouter)
+app.use('/facility', facilityRouter)
+app.use('/report', reportRouter)
+app.use('/report-status-history', reportHistoryRouter)
+app.use('/notification', notificationRouter)
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
