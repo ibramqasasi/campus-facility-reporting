@@ -1,4 +1,4 @@
-const ModelProfile = require('../model/profile')
+const ModelProfile = require('../models/profile')
 const sendResponse = require('../utils/response-api')
 
 class ProfileController {
