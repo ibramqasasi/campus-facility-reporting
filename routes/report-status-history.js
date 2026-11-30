@@ -1,6 +1,10 @@
-const ModelReportStatusHistory = require('../models/report-status-history')
-const sendResponse = require('../utils/response-api')
-const express = require('express')
-const router = express.Router()
+const express = require('express');
+const router = express.Router();
+const ReportStatusHistoryController = require('../controllers/report-status-history');
+const authenticate = require('../middlewares/authenticate');
 
-module.exports = router
+router.get('/', authenticate, ReportStatusHistoryController.index);
+router.get('/report/:reportId', authenticate, ReportStatusHistoryController.getByReport);
+router.get('/:id', authenticate, ReportStatusHistoryController.show);
+
+module.exports = router;
